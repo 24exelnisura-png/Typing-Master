@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Master - Improve Your Typing Speed</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Font Style: Montserrat for a clean, modern look -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-keyboard"></i> Typing <span class="master">Master</span>
+            </div>
+        </header>
+
+        <!-- Main Content: Typing Area -->
+        <main class="typing-main">
+            <div class="test-container">
+                
+                <!-- Typing Text Area -->
+                <div id="textDisplay" class="text-display">
+                    <!-- Text will be loaded here by JavaScript -->
+                    <span id="initialText">Click the 'Start Test' button to begin.</span>
+                </div>
+
+                <!-- User Input -->
+                <textarea id="textInput" class="text-input" placeholder="Type the text above here..." disabled></textarea>
+
+                <!-- Statistics Area -->
+                <div class="stats-panel">
+                    <div class="stat-item">
+                        <i class="fas fa-tachometer-alt"></i>
+                        <span class="label">WPM:</span>
+                        <span id="wpmValue" class="value">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-bullseye"></i>
+                        <span class="label">Accuracy:</span>
+                        <span id="accuracyValue" class="value">0%</span>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-clock"></i>
+                        <span class="label">Time:</span>
+                        <span id="timerValue" class="value">60s</span>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-times-circle"></i>
+                        <span class="label">Errors:</span>
+                        <span id="errorValue" class="value">0</span>
+                    </div>
+                </div>
+
+            </div>
+            
+        </main>
+
+        <!-- Control Panel & Footer -->
+        <div class="control-panel">
+            <button id="startButton" class="action-btn start-btn">
+                <i class="fas fa-play"></i> Start Test
+            </button>
+            <button id="resetButton" class="action-btn reset-btn" disabled>
+                <i class="fas fa-redo"></i> Reset
+            </button>
+        </div>
+        
+    </div>
+    
+    <footer class="app-footer">
+        Typing Master &copy; 2024 | Practice makes perfect.
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
